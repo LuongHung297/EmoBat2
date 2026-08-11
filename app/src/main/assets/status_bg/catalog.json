@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "_where": "App đọc file này ở filesDir/status_bg/catalog.json trước; không có mới rơi về bản trong assets/status_bg/. Thả bộ ảnh + catalog.json vào filesDir/status_bg/ là đổi được toàn bộ nền mà không build lại app.",
+  "_image": "image = tên 1 file ảnh, phủ hết bề ngang thanh (center-crop). Mỗi nền đúng 1 ảnh, không ghép. Tên để trần được (không đuôi); app tự thử .webp .png .jpg. Tìm theo thứ tự: filesDir/status_bg/<tên> → assets/status_bg/<tên> → res/drawable/<tên>. Mục cuối chỉ để bộ mẫu bg_status_* dưới res chạy được ngay, sau này bỏ đi được.",
+  "_size": "Ảnh nền là dải ngang 1440x192 px, WEBP lossy q80. Xem chi tiết ở _sizeGuide.",
+  "_sizeGuide": {
+    "recommended": "1440x192",
+    "minimum": "1080x144",
+    "splitPart": "720x192 mỗi mảnh khi dùng 2 parts",
+    "aspect": "7.5:1",
+    "why": "Thanh cao đúng bằng status bar gốc của máy (android:status_bar_height), không chỉnh được. Thực tế: 1080x2400 @2.75x ≈ 113 px; 1440 @3.5x ≈ 154 px; máy tai thỏ cao nhất ≈ 192 px. 1440 là bề ngang màn QHD rộng nhất đang phổ biến.",
+    "safeZoneX": "≥64 px mỗi mép — lề trái/phải kéo được tới 48dp nên chi tiết sát mép sẽ bị đồng hồ/icon đè",
+    "safeZoneCenter": "chừa ~30% giữa cho tai thỏ / camera đục lỗ, hoặc tách làm 2 parts",
+    "format": "WEBP lossy q80, mục tiêu < 60 KB/ảnh",
+    "note": "App vẽ center-crop theo bề ngang: ảnh cao hơn tỉ lệ sẽ bị cắt trên dưới, thấp hơn thì bị phóng to. Thanh chỉ cao ~40dp nên ưu tiên mảng màu lớn, gradient, đường chân trời; chữ và chi tiết nhỏ sẽ mất. Không cần bộ theo dpi — 1 ảnh, app tự decode về đúng cỡ cần vẽ."
+  },
+  "_colors": "Gradient dự phòng khi thiếu file ảnh, đồng thời là màu vẽ ô thumbnail trước lúc ảnh decode xong. Luôn khai 2 màu.",
+  "backgrounds": [
+    {
+      "id": "night_city",
+      "name": "Night City",
+      "image": "bg_status_1_part1",
+      "colors": [
+        "#241C8C",
+        "#7A5BE8"
+      ],
+      "pro": false
+    },
+    {
+      "id": "moonrise",
+      "name": "Moonrise",
+      "image": "bg_status_1_part2",
+      "colors": [
+        "#2B2170",
+        "#8A6BF0"
+      ],
+      "pro": false
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "image": "bg_status_2_part1",
+      "colors": [
+        "#1F2F6B",
+        "#5B8BE0"
+      ],
+      "pro": false
+    },
+    {
+      "id": "dusk",
+      "name": "Dusk",
+      "image": "bg_status_2_part2",
+      "colors": [
+        "#3A2A7A",
+        "#8F6BE0"
+      ],
+      "pro": false
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "image": "bg_status_3_part1",
+      "colors": [
+        "#1E3A6B",
+        "#4F8BD4"
+      ],
+      "pro": false
+    },
+    {
+      "id": "daybreak",
+      "name": "Daybreak",
+      "image": "bg_status_3_part2",
+      "colors": [
+        "#2F6BA8",
+        "#9FD4E8"
+      ],
+      "pro": false
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "image": null,
+      "colors": [
+        "#7B61FF",
+        "#3EC8E0"
+      ],
+      "pro": true
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "image": null,
+      "colors": [
+        "#FF9A5A",
+        "#FF4E8B"
+      ],
+      "pro": true
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "image": null,
+      "colors": [
+        "#00E5A0",
+        "#16C79A"
+      ],
+      "pro": true
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "image": null,
+      "colors": [
+        "#E8455F",
+        "#A31D3F"
+      ],
+      "pro": true
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "image": null,
+      "colors": [
+        "#2F4F8B",
+        "#1F2F5B"
+      ],
+      "pro": true
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Màn hình sạc: mở activity từ nền chỉ được phép khi app có quyền vẽ đè.
+        Thanh status bar KHÔNG dùng quyền này — nó đi qua TYPE_ACCESSIBILITY_OVERLAY.
+    -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Bật lại service sau khi khởi động máy, nếu không sẽ mất màn sạc cho tới lần mở app -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:name=".App"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:localeConfig="@xml/locales_config"
+
+        android:theme="@style/Theme.EmoBat">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.EmoBat"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/app_ad_id" />
+        <activity
+            android:name=".ui.charging.ChargingShowActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:taskAffinity=".charging"
+            android:theme="@style/Theme.EmoBat.ChargingShow"
+            android:turnScreenOn="true" />
+
+        <service
+            android:name=".service.EmoBatteryService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="battery_status_overlay" />
+        </service>
+
+        <!--
+            Đọc danh sách thông báo để vẽ lại icon của chúng lên thanh: thanh che mất icon
+            gốc nên không đọc thì người dùng mất hẳn thông báo trên status bar.
+            Người dùng tự cấp trong Cài đặt > Quyền truy cập thông báo.
+        -->
+        <!--
+            exported PHẢI là true: system server (uid 1000) là bên bind, khác uid với app.
+            Để false thì không ai bind được và service không bao giờ chạy. Cái chặn người
+            khác là android:permission bên dưới — chỉ hệ thống mới giữ quyền BIND_* đó.
+        -->
+        <service
+            android:name=".service.StatusBarNotificationListener"
+            android:exported="true"
+            android:label="@string/status_notif_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <!--
+            Chủ của thanh status bar tự chế. Phải là accessibility service: chỉ nó mới thêm
+            được cửa sổ TYPE_ACCESSIBILITY_OVERLAY, loại duy nhất vẽ được đè lên status bar
+            của hệ thống. Người dùng tự bật trong Cài đặt > Trợ năng.
+        -->
+        <service
+            android:name=".service.StatusBarAccessibilityService"
+            android:exported="true"
+            android:label="@string/status_a11y_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/status_bar_accessibility" />
+        </service>
+
+
+        <receiver
+            android:name=".widget.BatteryWidgetSmall"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_small" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.BatteryWidgetMedium"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_medium" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.BatteryWidgetPair"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_pair" />
+        </receiver>
+
+        <receiver
+            android:name=".service.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- AppCompat lưu lựa chọn ngôn ngữ vào đây; thiếu nó thì API < 33 mở lại app là
+             mất ngôn ngữ vừa chọn. -->
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+    </application>
+
+</manifest>

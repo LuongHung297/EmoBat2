@@ -1,0 +1,441 @@
+{
+  "version": 1,
+  "_backgrounds_note": "Bộ 32 gradient. Màu lấy áng chừng từ ảnh bảng màu — có hex gốc từ Figma thì thay thẳng vào đây, không phải sửa code.",
+  "backgrounds": [
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "colors": [
+        "#F5A623",
+        "#E8455F"
+      ],
+      "pro": false
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "colors": [
+        "#FFC24B",
+        "#F5842A"
+      ],
+      "pro": false
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "colors": [
+        "#6FC7EA",
+        "#4FA8E8"
+      ],
+      "pro": false
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "colors": [
+        "#5B6ABF",
+        "#A0338B"
+      ],
+      "pro": false
+    },
+    {
+      "id": "meadow",
+      "name": "Meadow",
+      "colors": [
+        "#3FBFA0",
+        "#8FD46A"
+      ],
+      "pro": false
+    },
+    {
+      "id": "blossom",
+      "name": "Blossom",
+      "colors": [
+        "#F2679B",
+        "#E8365F"
+      ],
+      "pro": false
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "colors": [
+        "#4A9BE8",
+        "#7FD3F5"
+      ],
+      "pro": false
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon",
+      "colors": [
+        "#4FC3C7",
+        "#F08CA0"
+      ],
+      "pro": false
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "colors": [
+        "#E8455F",
+        "#A31D3F"
+      ],
+      "pro": false
+    },
+    {
+      "id": "flare",
+      "name": "Flare",
+      "colors": [
+        "#E8457F",
+        "#F5842A"
+      ],
+      "pro": false
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "colors": [
+        "#4A6BE8",
+        "#8B4FD4"
+      ],
+      "pro": false
+    },
+    {
+      "id": "orchid",
+      "name": "Orchid",
+      "colors": [
+        "#8B3FC7",
+        "#E8459B"
+      ],
+      "pro": false
+    },
+    {
+      "id": "citrus",
+      "name": "Citrus",
+      "colors": [
+        "#F5D742",
+        "#B8D442"
+      ],
+      "pro": false
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "colors": [
+        "#3F7FE8",
+        "#4FD4E8"
+      ],
+      "pro": false
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "colors": [
+        "#2FB88F",
+        "#6FD46A"
+      ],
+      "pro": false
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "colors": [
+        "#F2679B",
+        "#E83F3F"
+      ],
+      "pro": false
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "colors": [
+        "#A06FD4",
+        "#E86FA8"
+      ],
+      "pro": true
+    },
+    {
+      "id": "fuchsia",
+      "name": "Fuchsia",
+      "colors": [
+        "#D43F9B",
+        "#F58CB8"
+      ],
+      "pro": true
+    },
+    {
+      "id": "tangerine",
+      "name": "Tangerine",
+      "colors": [
+        "#F58C3F",
+        "#E8453F"
+      ],
+      "pro": true
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "colors": [
+        "#A8E8D4",
+        "#C7E8A8"
+      ],
+      "pro": true
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "colors": [
+        "#F0DCC0",
+        "#F5C48C"
+      ],
+      "pro": true
+    },
+    {
+      "id": "magenta",
+      "name": "Magenta",
+      "colors": [
+        "#D42F8B",
+        "#F26FA8"
+      ],
+      "pro": true
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "colors": [
+        "#E8453F",
+        "#A31D2F"
+      ],
+      "pro": true
+    },
+    {
+      "id": "deepsea",
+      "name": "Deep Sea",
+      "colors": [
+        "#2F9BA8",
+        "#2F4F8B"
+      ],
+      "pro": true
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "colors": [
+        "#2F4F8B",
+        "#1F2F5B"
+      ],
+      "pro": true
+    },
+    {
+      "id": "tide",
+      "name": "Tide",
+      "colors": [
+        "#3F8BD4",
+        "#4FD4A8"
+      ],
+      "pro": true
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "colors": [
+        "#C7D442",
+        "#8FD46A"
+      ],
+      "pro": true
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "colors": [
+        "#8B3FC7",
+        "#4F2F8B"
+      ],
+      "pro": true
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "colors": [
+        "#F5D742",
+        "#E8A82F"
+      ],
+      "pro": true
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "colors": [
+        "#6F8BA8",
+        "#4F6F8B"
+      ],
+      "pro": true
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "colors": [
+        "#4F6FE8",
+        "#8B4FD4"
+      ],
+      "pro": true
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "colors": [
+        "#F26F8B",
+        "#E8453F"
+      ],
+      "pro": true
+    }
+  ],
+  "_effects_note": "asset = file trong assets/. Ưu tiên Lottie .json (vector, tải thẳng từ LottieFiles, không mờ khi phóng to); .webp động cũng chạy. Thiếu file thì tự rơi về hiệu ứng hạt vẽ bằng code. placement = full | bottom | top | center, quyết định vùng vẽ của asset (lửa/khói: bottom, mưa: top, mặc định full). Không dùng GIF (alpha 1-bit, răng cưa) hay video (Android bỏ kênh alpha).",
+  "effects": [
+    {
+      "id": "sparkle",
+      "name": "Sparkle",
+      "emoji": "✨",
+      "colors": [
+        "#3BE7C4",
+        "#12D7A8"
+      ],
+      "pro": false
+    },
+    {
+      "id": "bubbles",
+      "name": "Bubbles",
+      "emoji": "🫧",
+      "colors": [
+        "#A8C6FF",
+        "#7FA6FF"
+      ],
+      "pro": false
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "emoji": "🌧",
+      "colors": [
+        "#1F2933",
+        "#111827"
+      ],
+      "pro": false
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "emoji": "🔥",
+      "colors": [
+        "#FFB45A",
+        "#FF6B2C"
+      ],
+      "pro": false
+    },
+    {
+      "id": "blaze",
+      "name": "Blaze",
+      "emoji": "🔥",
+      "colors": [
+        "#FF7A2F",
+        "#E8261F"
+      ],
+      "asset": "effects/fire.json",
+      "placement": "bottom",
+      "pro": false
+    },
+    {
+      "id": "lightning",
+      "name": "Lighting",
+      "emoji": "⚡",
+      "colors": [
+        "#FF7A2F",
+        "#E8261F"
+      ],
+      "asset": "effects/lightning.json",
+      "pro": false
+    },
+    {
+      "id": "rolling",
+      "name": "Rolling",
+      "emoji": "☔",
+      "colors": [
+        "#FF7A2F",
+        "#E8261F"
+      ],
+      "asset": "effects/rolling.json",
+      "placement": "bottom",
+      "pro": false
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "emoji": "🌸",
+      "colors": [
+        "#FF7A2F",
+        "#E8261F"
+      ],
+      "asset": "effects/sakura.json",
+      "pro": false
+    },
+    {
+      "id": "none",
+      "name": "None",
+      "emoji": "✕",
+      "colors": [
+        "#ECECEC"
+      ],
+      "pro": false
+    }
+  ],
+  "textPresets": [
+    {
+      "id": "show_percent",
+      "label": "Show %"
+    },
+    {
+      "id": "time_to_full",
+      "label": "Time to full"
+    },
+    {
+      "id": "custom_line",
+      "label": "Custom line"
+    },
+    {
+      "id": "clock",
+      "label": "Clock"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "none",
+      "name": "None",
+      "pro": false
+    },
+    {
+      "id": "coin",
+      "name": "Coin",
+      "asset": "sound/coinsound.mp3",
+      "pro": false
+    },
+    {
+      "id": "zap",
+      "name": "Zap",
+      "asset": "sound/zap.mp3",
+      "pro": false
+    },
+    {
+      "id": "meow",
+      "name": "Meow",
+      "asset": "sound/meow.mp3",
+      "pro": false
+    },
+    {
+      "id": "my_audio",
+      "name": "My audio",
+      "pro": true
+    }
+  ],
+  "_emojis_note": "Icon nhan vat khong nam o day nua: doc tu emoji/catalog.json (filesDir/emoji -> assets/emoji)."
+}

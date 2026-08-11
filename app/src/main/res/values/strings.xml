@@ -1,0 +1,405 @@
+<resources>
+
+    <!-- Home -->
+    <string name="home_title">Charging Shows</string>
+    <string name="home_subtitle">Tap a style to preview</string>
+    <string name="home_search">Search</string>
+    <string name="home_battery_theme">BATTERY THEME</string>
+    <string name="home_charging_pin">CHARGING PIN</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_featured">DIY</string>
+    <string name="home_more_styles">More Styles</string>
+    <string name="home_favorite">Favorite</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search charging shows…</string>
+    <string name="search_cancel">Cancel</string>
+    <string name="search_recent">RECENT SEARCHES</string>
+    <string name="search_trending">TRENDING SEARCHES</string>
+    <!-- %1$s = số lượt cài của style, vd "2.1M" -->
+    <string name="search_trend_count">↗ %1$s</string>
+    <!-- %1$s = từ khoá người dùng vừa gõ -->
+    <string name="search_empty">No shows match “%1$s”.</string>
+    <string name="search_remove_title">Remove this search?</string>
+    <!-- %1$s = từ khoá sắp xoá -->
+    <string name="search_remove_body">“%1$s” will be removed from your recent searches.</string>
+    <string name="search_remove_confirm">Remove</string>
+
+    <!-- Categories -->
+    <string name="cat_trending">Trending</string>
+    <string name="cat_new">New</string>
+    <string name="cat_cute">Cute</string>
+    <string name="cat_neon">Neon</string>
+    <string name="cat_money">Money</string>
+
+    <!-- Splash & Onboard -->
+    <string name="splash_title">Charmoji</string>
+    <string name="splash_tagline">Your battery, full of character</string>
+    <string name="splash_loading">Loading…</string>
+    <string name="onboard_welcome_title">Welcome to Charmoji</string>
+    <string name="onboard_welcome_body">Turn your boring charge screen into a fun emoji show - cute animations play every time you plug in. No ads, no data.</string>
+    <string name="onboard_get_started">Get Started</string>
+    <string name="language_title">Choose your language</string>
+    <string name="language_subtitle">Select your preferred system language</string>
+    <string name="get_start_title">Language Selected Successfully!</string>
+    <string name="get_start_body">You are ready to proceed with %1$s. You can change this setting back at any time in your Settings panel.</string>
+    <string name="onboard_continue">Continue</string>
+    <string name="lock_title">Pro item</string>
+    <string name="lock_body">Watch a short ad to unlock this one, or get Pro to unlock everything.</string>
+    <string name="lock_watch_ad">Watch ad to unlock</string>
+    <string name="lock_get_pro">Get Pro</string>
+    <string name="lock_not_now">Not now</string>
+    <string name="howto_title">How to use</string>
+    <string name="howto_step_1">%1$d. SELECT \"DOWNLOADED SERVICES\" IN ACCESSIBILITY SETTING</string>
+    <string name="howto_step_2">%1$d. SELECT \"EMOJI BATTERY ICON CUSTOMIZE\"</string>
+    <string name="howto_step_3">%1$d. TURN ON</string>
+    <string name="premium_title">Charmoji Pro</string>
+    <string name="premium_subtitle">Unlock every show, effect &amp; emoji — no ads, no watermark.</string>
+    <string name="premium_close">Close</string>
+    <string name="premium_perk_shows">All 500+ charging shows &amp; effects</string>
+    <string name="premium_perk_backgrounds">Photo &amp; GIF backgrounds in DIY</string>
+    <string name="premium_perk_packs">Premium emoji personality packs</string>
+    <string name="premium_perk_export">HD export, no watermark</string>
+    <string name="premium_perk_ads">Remove all ads</string>
+    <string name="premium_monthly">Monthly</string>
+    <string name="premium_yearly">Yearly</string>
+    <string name="premium_lifetime">Lifetime</string>
+    <string name="premium_terms">Term of Use</string>
+    <string name="premium_continue">Continue</string>
+    <string name="legal_title">LEGAL</string>
+    <string name="legal_terms">Term of Use</string>
+    <string name="legal_privacy">Privacy Policy</string>
+    <string name="premium_restore">Restore</string>
+    <string name="premium_privacy">Privacy policy</string>
+    <string name="onboard_swipe_hint">←  Swipe to next  →</string>
+    <string name="question_charge_title">How often do you charge?</string>
+    <string name="question_charge_subtitle">This helps us customize your emoji reactions</string>
+    <string name="question_charge_every_day">Every day</string>
+    <string name="question_charge_few_times">A few times a week</string>
+    <string name="question_charge_once_day">Once a day</string>
+    <string name="question_charge_overnight">Overnight only</string>
+    <string name="question_charge_rarely">Rarely</string>
+    <string name="question_interest_title">What matters most to you?</string>
+    <string name="question_interest_subtitle">Help us personalize your widget experience</string>
+    <string name="question_interest_animations">Fun animations</string>
+    <string name="question_interest_health">Battery health alerts</string>
+    <string name="question_interest_widgets">Widget customization</string>
+    <string name="question_interest_sounds">Charging sounds</string>
+    <string name="question_interest_all">All of the above</string>
+    <string name="onboard_pop_title">Charging Shows That Pop</string>
+    <string name="onboard_pop_body">Pick at least 3 shows you love so Charmoji can suggest animations tailored just for you. Let\'s get started!</string>
+    <string name="onboard_react_title">Emoji Buddies React To Your Battery</string>
+    <string name="onboard_react_body">Discover thousands of cute emoji animations - from happy charging to sleepy low-battery. No boring status bars, only fun reactions.</string>
+    <string name="onboard_diy_title">Create Your Own Style</string>
+    <string name="onboard_diy_body">Don\'t just pick - create! Build custom charging shows in DIY Studio and save them to your personal library to revisit anytime.</string>
+
+    <!-- Banner -->
+    <string name="banner_title">Make your own show</string>
+    <string name="banner_subtitle">Background, effect, icon </string>
+
+    <!-- Status Bar -->
+    <string name="status_title">Status Bar</string>
+    <string name="status_subtitle">Your own bar over the system one</string>
+    <string name="status_margin_start">Left margin</string>
+    <string name="status_margin_end">Right margin</string>
+    <!-- %1$d = giá trị slider, đơn vị dp -->
+    <string name="status_dp_value">%1$ddp</string>
+    <string name="status_section_interface">INTERFACE</string>
+    <string name="status_tab_icon">Icon</string>
+    <string name="status_tab_background">Background</string>
+    <string name="status_icon_color">Icon color</string>
+    <string name="status_background_theme">Background theme</string>
+    <string name="status_section_emoji">EMOJI</string>
+    <string name="status_emoji_size">Emoji pin size</string>
+    <string name="status_section_pin">PIN</string>
+    <string name="status_pin_size">Percentage</string>
+    <string name="status_section_behavior">BEHAVIOR</string>
+    <string name="status_notif_label">Status Bar notifications</string>
+    <string name="status_notif_icons">Notification icons</string>
+    <string name="status_notif_icons_desc">Redraw other apps\' icons on the bar</string>
+    <string name="status_needs_notif_access">Needs notification access</string>
+    <string name="status_show_percent">Show battery %</string>
+    <string name="status_show_percent_desc">Print the live level next to the pin</string>
+    <string name="status_clock_24h">24-hour clock</string>
+    <string name="status_clock_24h_desc">Off shows AM / PM instead</string>
+    <string name="status_hide_shade">Hide with notification shade</string>
+    <string name="status_hide_shade_desc">Get out of the way when you swipe down</string>
+    <string name="status_hide_landscape">Hide in landscape</string>
+    <string name="status_hide_landscape_desc">Sizes are tuned for portrait</string>
+    <string name="status_apply">Apply status bar</string>
+    <string name="status_a11y_label">Emoji Battery Icon Customize</string>
+    <!-- Dòng xám dưới tên service trong Cài đặt > Trợ năng, khớp ảnh hướng dẫn. -->
+    <string name="status_a11y_summary">Provided by Emoji Battery Icon Customize</string>
+    <string name="status_a11y_desc">This app needs to be activated in Accessibility Service to show the Emoji Battery view on your status bar, and to step aside when the notification shade opens. It cannot read your screen content — only which app is in front. No personal data is collected or shared.</string>
+    <string name="status_a11y_needed">Accessibility service needed</string>
+    <string name="status_permission_desc">Only an accessibility service can draw above the system status bar. Turn on "Status Bar" in Settings > Accessibility.</string>
+    <string name="status_open_a11y">Open Accessibility</string>
+
+    <!-- Dùng chung với các màn khác -->
+    <string name="battery_custom">Custom</string>
+    <string name="battery_permission_title">Overlay permission needed</string>
+    <string name="battery_grant">Grant permission</string>
+    <string name="battery_pro">PRO</string>
+
+    <!-- Battery dashboard -->
+    <string name="dash_title">Battery</string>
+    <string name="dash_subtitle">live status</string>
+    <string name="dash_refresh">Refresh</string>
+    <string name="dash_custom_status">Custom Charging Status</string>
+
+    <string name="dash_state_charging">Charging…</string>
+    <string name="dash_state_full">Full</string>
+    <string name="dash_state_discharging">On battery</string>
+    <string name="dash_state_not_charging">Not charging</string>
+    <string name="dash_state_unknown">Unknown</string>
+
+    <string name="dash_plug_none">No charger</string>
+    <string name="dash_plug_ac">wall charger</string>
+    <string name="dash_plug_usb">USB</string>
+    <string name="dash_plug_wireless">wireless charger</string>
+    <string name="dash_plug_dock">dock</string>
+
+    <string name="dash_health_good">Good</string>
+    <string name="dash_health_overheat">Overheat</string>
+    <string name="dash_health_dead">Dead</string>
+    <string name="dash_health_over_voltage">Over voltage</string>
+    <string name="dash_health_cold">Cold</string>
+    <string name="dash_health_failure">Failure</string>
+    <string name="dash_health_unknown">Unknown</string>
+
+    <string name="dash_temperature">TEMPERATURE</string>
+    <string name="dash_voltage">VOLTAGE</string>
+    <string name="dash_health">HEALTH</string>
+    <string name="dash_capacity">CAPACITY</string>
+    <string name="dash_temp_normal">Normal</string>
+    <string name="dash_temp_hot">Hot</string>
+    <string name="dash_value_temperature">%1$s°C %2$s</string>
+    <string name="dash_value_voltage">%1$s V</string>
+    <string name="dash_value_capacity">%1$d mAh</string>
+    <string name="dash_value_unknown">—</string>
+
+    <string name="dash_until_full">%1$s until full</string>
+    <string name="dash_change_this_hour">%1$s this hour</string>
+    <string name="dash_estimating">Estimating charge time…</string>
+
+    <string name="dash_behavior">BEHAVIOR</string>
+    <string name="dash_full_alarm">Full-charge alarm</string>
+    <string name="dash_full_alarm_desc">Ring &amp; face cheers at 100%</string>
+    <string name="dash_overheat">Overheat warning</string>
+    <string name="dash_overheat_desc">Alert above 40°C</string>
+    <string name="dash_low_reminder">Low-battery reminder</string>
+    <string name="dash_low_reminder_desc">Nudge at 15%</string>
+
+    <string name="dash_today">TODAY</string>
+    <string name="dash_no_history">Collecting data — keep Application running to fill today\'s chart.</string>
+    <string name="dash_event_title">Charge Cycle Recorded</string>
+    <string name="dash_event_body">Charged +%1$d%% in %2$d minutes via %3$s. Temp peaked at %4$s°C.</string>
+    <string name="dash_no_event">No charge cycle recorded yet — plug in to log one.</string>
+
+    <!-- Style detail -->
+    <string name="detail_back">Back</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_preview_sound">Preview with sound</string>
+    <string name="detail_free">FREE</string>
+    <string name="detail_pro">PRO</string>
+    <string name="detail_meta">%1$s applied • %2$s • %3$s</string>
+    <string name="detail_quick_tweak">QUICK TWEAK</string>
+    <string name="detail_sound">Charging sound</string>
+    <string name="detail_sound_desc">Play a sound when plugged in</string>
+    <string name="detail_show_percent">Show battery %</string>
+    <string name="detail_show_percent_desc">Overlay live percentage + time-to-full</string>
+    <string name="detail_diy">Customize in DIY Studio</string>
+    <string name="detail_diy_desc">Swap emoji, text, effect, background</string>
+    <string name="detail_more_like_this">MORE LIKE THIS</string>
+    <string name="detail_apply">Apply charging show</string>
+    <string name="detail_download">Download</string>
+    <string name="detail_mock_clock">9:41</string>
+    <string name="detail_mock_percent">82%</string>
+    <string name="detail_mock_status">Charging · 1h 12m to full</string>
+    <string name="detail_missing">Style not found</string>
+
+    <!-- DIY Studio -->
+    <string name="diy_title">DIY Studio</string>
+    <string name="diy_save">Save</string>
+    <!-- Nhãn ở dock DIY, phải ngắn để 5 tool chia đều 1 hàng -->
+    <string name="diy_tab_background">BG</string>
+    <string name="diy_tab_effect">Effect</string>
+    <string name="diy_tab_emoji">Emoji</string>
+    <string name="diy_tab_text">Text</string>
+    <string name="diy_tab_sound">Sound</string>
+    <string name="diy_add_emoji">Add emoji</string>
+    <!-- Nhãn dưới dấu + của ô "thêm từ máy" -->
+    <string name="diy_add_image">Image</string>
+    <string name="diy_add_gif">GIF</string>
+    <string name="diy_add_video">Video</string>
+    <string name="diy_text_hint">Charging…</string>
+    <!-- %1$d = số giây tối đa cho file người dùng chọn -->
+    <string name="diy_sound_too_long">Clip is too long — pick one under %1$d seconds.</string>
+    <string name="diy_sound_trimmed">Only the first second will play.</string>
+    <string name="diy_sound_note">Plays once when the charger connects. Respects silent mode.</string>
+    <string name="diy_locked">Pro item — unlock to use</string>
+    <string name="diy_selected">Selected</string>
+
+    <!-- Save dialog -->
+    <string name="save_title">Save your creation</string>
+    <string name="save_name_hint">My Neon Show</string>
+    <string name="save_apply">Save &amp; apply now</string>
+    <string name="save_library">Save to Library only</string>
+    <string name="save_pro_note"><![CDATA[<b>HD export & no watermark</b> are Pro. Free saves add a small Charmoji watermark.]]></string>
+    <string name="save_go_pro">Go Pro</string>
+    <string name="save_default_name">My Neon Show</string>
+
+    <!-- Permission gate -->
+    <string name="perm_title">Almost there</string>
+    <string name="perm_headline">Let the show appear over your charge screen</string>
+    <string name="perm_body">Application needs a couple of Android permissions to draw the animation when you plug in. We ask for exactly what\'s needed — nothing more.</string>
+    <string name="perm_granted">GRANTED</string>
+    <string name="perm_required">REQUIRED</string>
+    <string name="perm_recommended">RECOMMENDED</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Full-charge alarm &amp; the background service badge.</string>
+    <string name="perm_notifications_action">Allow notifications</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_overlay_desc">The only way to show an animation over your lock / charge screen.App draws only while charging.</string>
+    <string name="perm_overlay_action">Allow overlay</string>
+    <string name="perm_battery">Ignore battery optimization</string>
+    <string name="perm_battery_desc">Keeps the show reliable so Android doesn\'t kill the service. Skippable, but shows may not trigger.</string>
+    <string name="perm_battery_action">Allow</string>
+    <string name="perm_apply">Continue</string>
+    <string name="perm_not_now">Not now</string>
+    <!-- Cổng quyền: bản của thanh status bar -->
+    <string name="perm_status_headline">Let your bar take over the top of the screen</string>
+    <string name="perm_status_body">Android only lets an accessibility service draw above the system status bar. Application uses it for nothing else — it cannot read your screen.</string>
+    <string name="perm_a11y">Accessibility service</string>
+    <string name="perm_a11y_desc">The only way to draw above the system status bar. Without it nothing shows.</string>
+    <string name="perm_a11y_action">Open Accessibility</string>
+    <string name="perm_notif_access">Notification access</string>
+    <string name="perm_notif_access_desc">Your bar covers Android\'s notification icons — without this they disappear.</string>
+    <string name="perm_notif_access_action">Allow notification access</string>
+    <string name="perm_status_battery_desc">Keeps the bar alive so Android doesn\'t kill the service. Skippable, but the bar may vanish.</string>
+    <string name="perm_status_note">On Xiaomi / Oppo / Vivo / Realme, also lock the app in Recents — some ROMs shut accessibility services down on their own.</string>
+
+    <string name="perm_oem_note">On Xiaomi / Oppo / Vivo / Realme also enable “Display pop-up windows while running in background” in the app settings — otherwise Android silently blocks the show even with the permissions above.</string>
+
+    <!-- Show vừa apply xong -->
+    <!-- %1$s = tên show vừa bật -->
+    <string name="live_title">%1$s is live</string>
+    <string name="live_body">It will play automatically every time you plug in your charger.</string>
+    <string name="live_preview">Preview full screen</string>
+    <string name="live_customize">Customize this show</string>
+    <string name="live_while_here">WHILE YOU\'RE HERE</string>
+    <string name="live_emoji_title">Build your own Status Bar too</string>
+    <string name="live_emoji_desc">Custom clock, icons and background on top</string>
+
+    <!-- Overlay service -->
+    <string name="service_channel_name">Status bar overlay</string>
+    <string name="service_channel_desc">Keeps the custom status bar alive and logs battery history.</string>
+    <string name="service_notification_title">Status Bar is on</string>
+    <string name="service_notification_title_show">Charging show is armed</string>
+    <string name="service_notification_text">%1$d%% • %2$s</string>
+    <string name="service_action_stop_show">Turn off show</string>
+
+    <!-- Battery alerts -->
+    <string name="alert_channel_name">Battery alerts</string>
+    <string name="alert_channel_desc">Full charge, overheating and low-battery warnings.</string>
+    <string name="alert_full_title">Fully charged ⚡</string>
+    <string name="alert_full_text">100% — unplug to keep the battery healthy.</string>
+    <string name="alert_heat_title">Battery is hot 🔥</string>
+    <string name="alert_heat_text">%1$d°C. Unplug or stop heavy apps for a while.</string>
+    <string name="alert_low_title">Low battery 🪫</string>
+    <string name="alert_low_text">%1$d%% left — time to charge.</string>
+
+    <!-- Charging show -->
+    <string name="show_charging">Charging</string>
+    <string name="show_charging_to_full">Charging · %1$s to full</string>
+    <string name="show_full">Fully charged</string>
+    <string name="show_duration_hm">%1$dh %2$dm</string>
+    <string name="show_duration_m">%1$dm</string>
+    <string name="show_close">Close</string>
+
+    <!-- Profile -->
+    <string name="profile_settings">Settings</string>
+    <string name="profile_title">Me</string>
+    <string name="profile_subtitle">Manage your personal shows</string>
+    <string name="profile_active_now">ACTIVE NOW</string>
+    <string name="profile_no_show">No show yet</string>
+    <string name="profile_no_show_desc">Pick one in Home or build it in DIY Studio.</string>
+    <string name="profile_show_state">Charging show · %1$s · sound %2$s</string>
+    <string name="profile_overlay_state">%1$s pin · bar %2$s</string>
+    <string name="profile_on">on</string>
+    <string name="profile_off">off</string>
+    <string name="profile_sound_on">on</string>
+    <string name="profile_sound_off">off</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_create">Create</string>
+    <string name="profile_manage">Manage</string>
+    <string name="profile_tab_my_diy">My DIY</string>
+    <string name="profile_tab_favorites">Favorites</string>
+    <string name="profile_tab_widgets">Widgets</string>
+    <string name="profile_new_diy">New DIY</string>
+    <string name="profile_favorites_empty">Nothing saved yet — tap the heart on a style in Home.</string>
+    <string name="profile_widgets_empty">Home-screen widgets are not built yet.</string>
+    <string name="profile_see_more">See More</string>
+    <string name="profile_widgets_row">Home-screen widgets</string>
+
+    <!-- Battery widgets -->
+    <string name="widget_title">Battery Widgets</string>
+    <!-- %1$d = mức pin thật lúc mở màn -->
+    <string name="widget_subtitle">emoji + %1$d%%</string>
+    <string name="widget_size_small">Small</string>
+    <string name="widget_size_medium">Medium</string>
+    <string name="widget_size_pair">Pair</string>
+    <string name="widget_style_emoji">Emoji Face</string>
+    <string name="widget_style_ring">Ring %</string>
+    <string name="widget_style_bar">Classic Bar</string>
+    <string name="widget_style_capsule">Capsule</string>
+    <string name="widget_style_heart">Heart</string>
+    <string name="widget_style_pet">Pet Level</string>
+    <string name="widget_style_jar">Liquid Jar</string>
+    <string name="widget_refresh_note">Widgets update on Android\'s schedule (~30 min) unless the overlay service is running. Pair with an active show for real-time %.</string>
+    <string name="widget_add">Add to home screen</string>
+    <string name="widget_pin_sent">Check your home screen to place the widget.</string>
+    <string name="widget_pin_unsupported">Your launcher doesn\'t support adding widgets from an app — add it by long-pressing the home screen.</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_count">%1$d items saved</string>
+    <string name="library_empty">No creations yet — tap ✚ to build your first show.</string>
+    <string name="profile_empty_state_row">Toggle DIY empty state</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_show">CHARGING SHOW</string>
+    <string name="settings_autoplay">Auto-play on charge</string>
+    <string name="settings_autoplay_desc">Show fires when charger connects</string>
+    <string name="settings_sound">Charging sound</string>
+    <string name="settings_sound_desc">Respect silent mode</string>
+    <string name="settings_dismiss_unlock">Auto-dismiss on unlock</string>
+    <string name="settings_dismiss_unlock_desc">Hide show when you use the phone</string>
+    <string name="settings_no_show">Pick or build a show first</string>
+    <string name="settings_needs_overlay">Allow “Display over other apps” first.</string>
+    <string name="settings_section_permissions">PERMISSIONS</string>
+    <string name="settings_perm_on">ON</string>
+    <string name="settings_perm_fix">FIX</string>
+    <string name="settings_section_pro">PREMIUM</string>
+    <string name="settings_pro_title">Upgrade to Pro</string>
+    <string name="settings_pro_plan">Free plan · ads on</string>
+    <string name="settings_pro_action">Upgrade</string>
+    <string name="settings_pro_soon">In-app purchases aren\'t live yet — coming soon.</string>
+    <string name="settings_section_about">ABOUT</string>
+    <string name="settings_rate">Ratings</string>
+    <string name="settings_share">Share app</string>
+    <string name="settings_share_text">turn your charging screen into a show. https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <!-- %1$s = versionName đọc từ PackageManager -->
+    <string name="settings_version_value">%1$s </string>
+    <string name="settings_no_app">No app on this phone can open that.</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_status">Status</string>
+    <string name="nav_battery">Battery</string>
+    <string name="nav_profile">Profile</string>
+    <string name="manage_your_personal_shows">Manage your personal shows</string>
+    <string name="choose_a_personality">Choose a Personality</string>
+</resources>

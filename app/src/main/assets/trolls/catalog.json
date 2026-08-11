@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "_where": "App đọc file này ở filesDir/trolls/catalog.json trước; không có mới rơi về bản trong assets/trolls/. Thả bộ pack + catalog.json vào filesDir/trolls/ là đổi được toàn bộ mà không build lại app.",
+  "_pack": "Mỗi pack là 1 nhân vật: 5 khung pin + 5 khung emoji, đánh số 1..5 theo mức pin từ cạn tới đầy (battery1 = rỗng, battery5 = đầy; emoji1 = buồn nhất, emoji5 = vui nhất). Đường dẫn ảnh = <id>/battery<N>.png và <id>/emoji<N>.png, tính từ thư mục trolls/.",
+  "_levels": "Mốc chia 5 khung: >=80%% -> khung 5, >=60 -> 4, >=40 -> 3, >=20 -> 2, còn lại -> 1.",
+  "packs": [
+    {
+      "id": "troll_0001",
+      "name": "Troll 01",
+      "pro": false
+    },
+    {
+      "id": "troll_0002",
+      "name": "Troll 02",
+      "pro": false
+    },
+    {
+      "id": "troll_0003",
+      "name": "Troll 03",
+      "pro": false
+    },
+    {
+      "id": "troll_0004",
+      "name": "Troll 04",
+      "pro": false
+    },
+    {
+      "id": "troll_0005",
+      "name": "Troll 05",
+      "pro": false
+    },
+    {
+      "id": "troll_0006",
+      "name": "Troll 06",
+      "pro": false
+    },
+    {
+      "id": "troll_0007",
+      "name": "Troll 07",
+      "pro": false
+    },
+    {
+      "id": "troll_0008",
+      "name": "Troll 08",
+      "pro": false
+    },
+    {
+      "id": "troll_0009",
+      "name": "Troll 09",
+      "pro": false
+    },
+    {
+      "id": "troll_0010",
+      "name": "Troll 10",
+      "pro": true
+    },
+    {
+      "id": "troll_0011",
+      "name": "Troll 11",
+      "pro": true
+    },
+    {
+      "id": "troll_0012",
+      "name": "Troll 12",
+      "pro": true
+    },
+    {
+      "id": "troll_0013",
+      "name": "Troll 13",
+      "pro": true
+    },
+    {
+      "id": "troll_0014",
+      "name": "Troll 14",
+      "pro": true
+    },
+    {
+      "id": "troll_0015",
+      "name": "Troll 15",
+      "pro": true
+    },
+    {
+      "id": "troll_0016",
+      "name": "Troll 16",
+      "pro": true
+    },
+    {
+      "id": "troll_0017",
+      "name": "Troll 17",
+      "pro": true
+    },
+    {
+      "id": "troll_0018",
+      "name": "Troll 18",
+      "pro": true
+    }
+  ]
+}

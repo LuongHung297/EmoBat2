@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EmoBat</string>
+
+    <!-- Màn Legal đọc 2 link này. Để trống thì màn báo "chưa có nội dung". -->
+    <string name="privacy_policy_url" translatable="false"></string>
+    <string name="term_of_use_url" translatable="false"></string>
+    <string name="support_email" translatable="false"></string>
+     Ads Test — thay bằng real id khi release
+    <string name="app_ad_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string-array name="banner_ad_unit_id" translatable="false">
+        <item>ca-app-pub-3940256099942544/9214589741</item>
+    </string-array>
+    <string-array name="interstitial_ad_unit_id" translatable="false">
+        <item>ca-app-pub-3940256099942544/1033173712</item>
+    </string-array>
+    <string-array name="reward_ad_unit_id" translatable="false">
+        <item>ca-app-pub-3940256099942544/5224354917</item>
+    </string-array>
+    <string-array name="native_ad_unit_id" translatable="false">
+        <item>ca-app-pub-3940256099942544/2247696110</item>
+        <item>ca-app-pub-3940256099942544/2247696110</item>
+    </string-array>
+    <string-array name="open_ad_unit_id" translatable="false">
+        <item>none</item>
+    </string-array>
+
+    <string name="sub_monthly" translatable="false">anime.girlfriend.app.monthly</string>
+    <string name="sub_yearly" translatable="false">anime.girlfriend.app.yearly1</string>
+    <string name="iap_lifetime" translatable="false">lifetime</string>
+</resources>

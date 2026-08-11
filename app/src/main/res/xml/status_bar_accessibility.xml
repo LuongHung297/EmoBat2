@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    canRetrieveWindowContent=false: service không đọc được nội dung màn hình. Nó chỉ cần
+    2 thứ — quyền dựng cửa sổ TYPE_ACCESSIBILITY_OVERLAY (loại duy nhất nằm trên lớp status
+    bar hệ thống), và tên package của cửa sổ vừa lên trước để biết lúc nào trung tâm thông
+    báo mở mà tránh đường.
+
+    notificationTimeout=0: có throttle thì thanh còn nằm đè lên shade thêm chừng ấy ms.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/status_a11y_desc"
+    android:notificationTimeout="0"
+    android:summary="@string/status_a11y_summary" />

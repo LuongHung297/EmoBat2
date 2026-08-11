@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.EmoBat" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Màn hình sạc: nền do Compose vẽ, thanh hệ thống trong suốt, không animation vào màn. -->
+    <style name="Theme.EmoBat.ChargingShow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

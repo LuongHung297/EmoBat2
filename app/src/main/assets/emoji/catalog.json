@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "_note": "Icon nhan vat cho charging show va DIY. Doc theo thu tu filesDir/emoji -> assets/emoji. Them icon = tha file <id>.webp vao thu muc roi them id vao day.",
+  "_sizeGuide": {
+    "recommended": "360x360",
+    "format": "WEBP q85, nen trong suot",
+    "note": "Ve giua man sac o ~200dp; 360px du net tren man 3x."
+  },
+  "emojis": [
+    {
+      "id": "emoji_0001",
+      "name": "Emoji 01",
+      "pro": false
+    },
+    {
+      "id": "emoji_0010",
+      "name": "Emoji 02",
+      "pro": false
+    },
+    {
+      "id": "emoji_0019",
+      "name": "Emoji 03",
+      "pro": true
+    },
+    {
+      "id": "emoji_0028",
+      "name": "Emoji 04",
+      "pro": false
+    },
+    {
+      "id": "emoji_0037",
+      "name": "Emoji 05",
+      "pro": false
+    },
+    {
+      "id": "emoji_0046",
+      "name": "Emoji 06",
+      "pro": true
+    },
+    {
+      "id": "emoji_0055",
+      "name": "Emoji 07",
+      "pro": false
+    },
+    {
+      "id": "emoji_0064",
+      "name": "Emoji 08",
+      "pro": false
+    },
+    {
+      "id": "emoji_0073",
+      "name": "Emoji 09",
+      "pro": true
+    },
+    {
+      "id": "emoji_0082",
+      "name": "Emoji 10",
+      "pro": false
+    },
+    {
+      "id": "emoji_0091",
+      "name": "Emoji 11",
+      "pro": false
+    },
+    {
+      "id": "emoji_0100",
+      "name": "Emoji 12",
+      "pro": true
+    },
+    {
+      "id": "emoji_0109",
+      "name": "Emoji 13",
+      "pro": false
+    },
+    {
+      "id": "emoji_0118",
+      "name": "Emoji 14",
+      "pro": false
+    },
+    {
+      "id": "emoji_0127",
+      "name": "Emoji 15",
+      "pro": true
+    },
+    {
+      "id": "emoji_0136",
+      "name": "Emoji 16",
+      "pro": false
+    },
+    {
+      "id": "emoji_0145",
+      "name": "Emoji 17",
+      "pro": false
+    },
+    {
+      "id": "emoji_0154",
+      "name": "Emoji 18",
+      "pro": true
+    },
+    {
+      "id": "emoji_0163",
+      "name": "Emoji 19",
+      "pro": false
+    },
+    {
+      "id": "emoji_0172",
+      "name": "Emoji 20",
+      "pro": false
+    },
+    {
+      "id": "emoji_0181",
+      "name": "Emoji 21",
+      "pro": true
+    },
+    {
+      "id": "emoji_0190",
+      "name": "Emoji 22",
+      "pro": false
+    },
+    {
+      "id": "emoji_0199",
+      "name": "Emoji 23",
+      "pro": false
+    },
+    {
+      "id": "emoji_0208",
+      "name": "Emoji 24",
+      "pro": true
+    },
+    {
+      "id": "emoji_0217",
+      "name": "Emoji 25",
+      "pro": false
+    },
+    {
+      "id": "emoji_0226",
+      "name": "Emoji 26",
+      "pro": false
+    },
+    {
+      "id": "emoji_0235",
+      "name": "Emoji 27",
+      "pro": true
+    },
+    {
+      "id": "emoji_0244",
+      "name": "Emoji 28",
+      "pro": false
+    },
+    {
+      "id": "emoji_0253",
+      "name": "Emoji 29",
+      "pro": false
+    },
+    {
+      "id": "emoji_0262",
+      "name": "Emoji 30",
+      "pro": true
+    },
+    {
+      "id": "emoji_0271",
+      "name": "Emoji 31",
+      "pro": false
+    },
+    {
+      "id": "emoji_0280",
+      "name": "Emoji 32",
+      "pro": false
+    },
+    {
+      "id": "emoji_0289",
+      "name": "Emoji 33",
+      "pro": true
+    },
+    {
+      "id": "emoji_0298",
+      "name": "Emoji 34",
+      "pro": false
+    },
+    {
+      "id": "emoji_0307",
+      "name": "Emoji 35",
+      "pro": false
+    },
+    {
+      "id": "emoji_0316",
+      "name": "Emoji 36",
+      "pro": true
+    },
+    {
+      "id": "emoji_0325",
+      "name": "Emoji 37",
+      "pro": false
+    },
+    {
+      "id": "emoji_0334",
+      "name": "Emoji 38",
+      "pro": false
+    },
+    {
+      "id": "emoji_0343",
+      "name": "Emoji 39",
+      "pro": true
+    },
+    {
+      "id": "emoji_0352",
+      "name": "Emoji 40",
+      "pro": false
+    },
+    {
+      "id": "emoji_0361",
+      "name": "Emoji 41",
+      "pro": false
+    },
+    {
+      "id": "emoji_0370",
+      "name": "Emoji 42",
+      "pro": true
+    },
+    {
+      "id": "emoji_0379",
+      "name": "Emoji 43",
+      "pro": false
+    },
+    {
+      "id": "emoji_0388",
+      "name": "Emoji 44",
+      "pro": false
+    },
+    {
+      "id": "emoji_0397",
+      "name": "Emoji 45",
+      "pro": true
+    },
+    {
+      "id": "emoji_0406",
+      "name": "Emoji 46",
+      "pro": false
+    },
+    {
+      "id": "emoji_0415",
+      "name": "Emoji 47",
+      "pro": false
+    },
+    {
+      "id": "emoji_0424",
+      "name": "Emoji 48",
+      "pro": true
+    },
+    {
+      "id": "emoji_0433",
+      "name": "Emoji 49",
+      "pro": false
+    },
+    {
+      "id": "emoji_0442",
+      "name": "Emoji 50",
+      "pro": false
+    },
+    {
+      "id": "emoji_0451",
+      "name": "Emoji 51",
+      "pro": true
+    },
+    {
+      "id": "emoji_0460",
+      "name": "Emoji 52",
+      "pro": false
+    },
+    {
+      "id": "emoji_0469",
+      "name": "Emoji 53",
+      "pro": false
+    },
+    {
+      "id": "emoji_0478",
+      "name": "Emoji 54",
+      "pro": true
+    },
+    {
+      "id": "emoji_0487",
+      "name": "Emoji 55",
+      "pro": false
+    },
+    {
+      "id": "emoji_0496",
+      "name": "Emoji 56",
+      "pro": false
+    },
+    {
+      "id": "emoji_0505",
+      "name": "Emoji 57",
+      "pro": true
+    },
+    {
+      "id": "emoji_0514",
+      "name": "Emoji 58",
+      "pro": false
+    },
+    {
+      "id": "emoji_0523",
+      "name": "Emoji 59",
+      "pro": false
+    },
+    {
+      "id": "emoji_0532",
+      "name": "Emoji 60",
+      "pro": true
+    },
+    {
+      "id": "emoji_0541",
+      "name": "Emoji 61",
+      "pro": false
+    },
+    {
+      "id": "emoji_0550",
+      "name": "Emoji 62",
+      "pro": false
+    },
+    {
+      "id": "emoji_0559",
+      "name": "Emoji 63",
+      "pro": true
+    },
+    {
+      "id": "emoji_0568",
+      "name": "Emoji 64",
+      "pro": false
+    },
+    {
+      "id": "emoji_0577",
+      "name": "Emoji 65",
+      "pro": false
+    },
+    {
+      "id": "emoji_0586",
+      "name": "Emoji 66",
+      "pro": true
+    },
+    {
+      "id": "emoji_0595",
+      "name": "Emoji 67",
+      "pro": false
+    },
+    {
+      "id": "emoji_0604",
+      "name": "Emoji 68",
+      "pro": false
+    },
+    {
+      "id": "emoji_0613",
+      "name": "Emoji 69",
+      "pro": true
+    },
+    {
+      "id": "emoji_0622",
+      "name": "Emoji 70",
+      "pro": false
+    },
+    {
+      "id": "emoji_0631",
+      "name": "Emoji 71",
+      "pro": false
+    },
+    {
+      "id": "emoji_0640",
+      "name": "Emoji 72",
+      "pro": true
+    },
+    {
+      "id": "emoji_0649",
+      "name": "Emoji 73",
+      "pro": false
+    },
+    {
+      "id": "emoji_0658",
+      "name": "Emoji 74",
+      "pro": false
+    },
+    {
+      "id": "emoji_0667",
+      "name": "Emoji 75",
+      "pro": true
+    },
+    {
+      "id": "emoji_0676",
+      "name": "Emoji 76",
+      "pro": false
+    },
+    {
+      "id": "emoji_0685",
+      "name": "Emoji 77",
+      "pro": false
+    },
+    {
+      "id": "emoji_0694",
+      "name": "Emoji 78",
+      "pro": true
+    },
+    {
+      "id": "emoji_0703",
+      "name": "Emoji 79",
+      "pro": false
+    },
+    {
+      "id": "emoji_0712",
+      "name": "Emoji 80",
+      "pro": false
+    },
+    {
+      "id": "emoji_0721",
+      "name": "Emoji 81",
+      "pro": true
+    },
+    {
+      "id": "emoji_0730",
+      "name": "Emoji 82",
+      "pro": false
+    },
+    {
+      "id": "emoji_0739",
+      "name": "Emoji 83",
+      "pro": false
+    },
+    {
+      "id": "emoji_0748",
+      "name": "Emoji 84",
+      "pro": true
+    },
+    {
+      "id": "emoji_0757",
+      "name": "Emoji 85",
+      "pro": false
+    },
+    {
+      "id": "emoji_0766",
+      "name": "Emoji 86",
+      "pro": false
+    },
+    {
+      "id": "emoji_0775",
+      "name": "Emoji 87",
+      "pro": true
+    },
+    {
+      "id": "emoji_0784",
+      "name": "Emoji 88",
+      "pro": false
+    },
+    {
+      "id": "emoji_0793",
+      "name": "Emoji 89",
+      "pro": false
+    },
+    {
+      "id": "emoji_0802",
+      "name": "Emoji 90",
+      "pro": true
+    },
+    {
+      "id": "emoji_0811",
+      "name": "Emoji 91",
+      "pro": false
+    },
+    {
+      "id": "emoji_0820",
+      "name": "Emoji 92",
+      "pro": false
+    },
+    {
+      "id": "emoji_0829",
+      "name": "Emoji 93",
+      "pro": true
+    },
+    {
+      "id": "emoji_0838",
+      "name": "Emoji 94",
+      "pro": false
+    },
+    {
+      "id": "emoji_0847",
+      "name": "Emoji 95",
+      "pro": false
+    },
+    {
+      "id": "emoji_0856",
+      "name": "Emoji 96",
+      "pro": true
+    }
+  ]
+}
